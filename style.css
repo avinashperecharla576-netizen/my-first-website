@@ -110,5 +110,6 @@
 }
 
 .centered-text{
+  text-decoration : none;
   text-align: center;
 }
